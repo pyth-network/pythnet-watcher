@@ -1,5 +1,9 @@
 # Pythnet Watcher
 
+**Deprecated**:​ This repository targets the retired Pythnet appchain; see the [Pyth Core upgrade](https://docs.pyth.network/pro/pyth-core-upgrade) for the current architecture
+
+---
+
 This project is a Rust-based utility for listening to messages on **Pythnet**, processing, and signing them.
 
 ---
